@@ -710,19 +710,23 @@ a:hover {
 }
 
 .lab-page-header {
-  position: relative;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-align: left;
   padding-top: 1.5rem;
 }
 
 .lab-page-logo {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  width: 110px;
-  height: 90px;
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
   object-fit: contain;
-  transform: translateY(-50%);
+}
+
+.lab-page-heading {
+  min-width: 0;
 }
 
 .lab-page-title {
@@ -937,15 +941,21 @@ a:hover {
 
   .lab-page-header {
     padding-top: 0;
+    gap: 0.75rem;
   }
 
   .lab-page-logo {
-    position: static;
-    display: block;
-    width: 90px;
-    height: 90px;
-    margin: 0 auto 0.75rem;
-    transform: none;
+    flex-basis: 56px;
+    width: 56px;
+    height: 56px;
+  }
+
+  .lab-page-title .lab-name-full {
+    font-size: 1.2rem;
+  }
+
+  .lab-page-subtitle {
+    font-size: 0.82rem;
   }
 }
 
