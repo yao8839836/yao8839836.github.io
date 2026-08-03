@@ -706,7 +706,7 @@ a:hover {
 }
 
 .lab-hero::before {
-  height: 200px;
+  height: 100%;
 }
 
 .lab-page-header {
@@ -719,9 +719,9 @@ a:hover {
 }
 
 .lab-page-logo {
-  flex: 0 0 72px;
-  width: 72px;
-  height: 72px;
+  flex: 0 0 90px;
+  width: 90px;
+  height: 90px;
   object-fit: contain;
 }
 
@@ -735,6 +735,7 @@ a:hover {
   color: var(--color-primary);
   letter-spacing: -0.02em;
   line-height: 1.3;
+  margin-left: 0.65rem;
   margin-bottom: 0.4rem;
 }
 
@@ -945,9 +946,9 @@ a:hover {
   }
 
   .lab-page-logo {
-    flex-basis: 56px;
-    width: 56px;
-    height: 56px;
+    flex-basis: 64px;
+    width: 64px;
+    height: 64px;
   }
 
   .lab-page-title .lab-name-full {
